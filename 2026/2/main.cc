@@ -91,8 +91,7 @@ int main() {
 
 		for (char operation : std::string_view{ROBOT_PROGRAM}) {
 			
-			// t0 prev = "r", next = "o" but freq[r] = 246 , new_string = "rr"
-			// t1 prev = "r", next = "
+			// t0 prev = "r", proposed = "o" but freq[r] = 246 , new = "r", new_string = "rr", freq[r] = 245
 			if (frequency[prev] > 0) {
 				optimal_robot_program.push_back(prev);
 				--frequency[prev];
