@@ -1,6 +1,6 @@
 # Advent of Code
 
-C++ and Python puzzle solutions organized by year and day in `YEAR/DAY/` directories. C++ solutions use `main.cc`, Python solutions use `main.py`, and `task.html` contains the puzzle statement.
+C++ and Python puzzle solutions organized by year and day in `YEAR/DAY/` directories. C++ solutions use `main.cc`, Python solutions use `main.py`, and each day’s `README.md` links to the official puzzle.
 
 I write all puzzle solutions by hand, without AI coding assistance.
 
