@@ -1,4 +1,7 @@
-# Advent of Code
+<h1>
+  <img alt="" src="https://adventofcode.com/favicon.png" height="70" valign="middle">
+  &nbsp;Advent of Code
+</h1>
 
 C++ and Python puzzle solutions organized by year and day in `YEAR/DAY/` directories. C++ solutions use `main.cc`, Python solutions use `main.py`, and `task.html` contains the puzzle statement.
 
