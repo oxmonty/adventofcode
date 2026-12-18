@@ -1,5 +1,5 @@
 <h1>
-  <img alt="" src="https://adventofcode.com/favicon.png" height="70" valign="middle">
+  <img alt="" src="./assets/icon.svg" height="70" valign="middle">
   &nbsp;Advent of Code
 </h1>
 
